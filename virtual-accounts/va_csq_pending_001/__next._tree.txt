@@ -1,0 +1,2 @@
+:HL["/gloco-preview/_next/static/chunks/0315wk51ykasr.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"(dashboard)","param":null,"prefetchHints":0,"slots":{"children":{"name":"virtual-accounts","param":null,"prefetchHints":0,"slots":{"children":{"name":"id","param":{"type":"d","key":"va_csq_pending_001","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}},"staleTime":300,"buildId":"Y-fSOoKrwwnUvRxLBJccr"}
